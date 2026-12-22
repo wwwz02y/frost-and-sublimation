@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>落雪积冰 · 击碎化雪</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="ice-canvas" aria-label="落雪积冰交互画布"></canvas>
+
+      <div id="controls" aria-label="音效控制">
+        <button
+          id="btn-sound"
+          class="icon-btn"
+          type="button"
+          aria-label="关闭声音"
+          title="声音开关"
+        >
+          <svg class="icon-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 5.5L6.5 9.2H3.5v5.6h3L11 18.5V5.5z" />
+            <path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8" />
+            <path d="M18.3 5.8a8.8 8.8 0 0 1 0 12.4" />
+          </svg>
+          <svg class="icon-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 5.5L6.5 9.2H3.5v5.6h3L11 18.5V5.5z" />
+            <path d="M15.5 9.5l5 5" />
+            <path d="M20.5 9.5l-5 5" />
+          </svg>
+        </button>
+      </div>
+
+      <p id="hint" aria-live="polite">轻触冰面 · 击碎化雪</p>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
