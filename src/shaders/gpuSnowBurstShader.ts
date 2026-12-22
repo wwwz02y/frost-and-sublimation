@@ -55,8 +55,8 @@ vec3 curlWind3D(vec3 p, float t) {
     cos(p.x * f2 + p.y * f2 * 0.7) * 0.22
   );
 
-  // Cohesive graceful prevailing alpine cross-wind sweeping left-to-right & slightly upward
-  vec3 gust = vec3(0.58 + 0.32 * sin(t * 0.28 + p.y * 0.22), 0.06, 0.0);
+  // Cohesive graceful alpine wind drifting slightly downward & gently toward viewer so burst blends into incoming sky snow
+  vec3 gust = vec3(0.36 + 0.24 * sin(t * 0.28 + p.y * 0.22), -0.18, 0.55);
   return c1 * 1.15 + c2 + gust;
 }
 
